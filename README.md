@@ -75,7 +75,7 @@ jupyter notebook Projeto_Deteccao_Fraudes_Cartao.ipynb
 
 ```text
 projeto_fraudes_cartao/
-├── Projeto_Deteccao_Fraudes_Cartao.ipynb
+├── Projeto_Deteccao_Fraudes_Cartao_final.ipynb
 └── README.md
 ```
 
